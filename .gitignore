@@ -9,6 +9,10 @@ node_modules/
 */.env
 **/.env
 *.env.local
+# Allow example templates
+!.env.example
+!**/.env.example
+
 
 # Local MongoDB data storage
 server/data/
