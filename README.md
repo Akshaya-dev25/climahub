@@ -1,8 +1,22 @@
-# ClimaHub 🌍
+# ClimaHub 
 
 > **Centralized Climate Research Data Platform for Universities and Environmental Science Labs**
 
 ClimaHub is a full-stack MERN platform designed for researchers to upload, explore, visualize, and discuss climate and environmental datasets. It includes JWT-based authentication, interactive data visualizations using Recharts, and a dataset commenting feature. For local development, it uses MongoDB Memory Server, so a separately hosted database is not required.
+
+## Built With
+
+**Frontend:** React 19, Vite, React Router, JavaScript, CSS
+
+**Backend:** Node.js, Express.js, Mongoose
+
+**Database:** MongoDB (MongoDB Memory Server)
+
+**Visualization:** Recharts
+
+**Authentication:** JWT, bcryptjs
+
+**Other Tools:** Git, GitHub
 
 [![GitHub repo](https://img.shields.io/badge/GitHub-Akshaya--dev25%2Fclimahub-2ea44f?logo=github)](https://github.com/Akshaya-dev25/climahub)
 
@@ -25,7 +39,7 @@ ClimaHub is a full-stack MERN platform designed for researchers to upload, explo
 
 ---
 
-## ✨ Features
+## Features
 
 ### Frontend (React + Vite)
 - **Gradient Landing Hero** on the dashboard with live-calculated stats — total datasets, total observations, and contributor count pulled directly from the API.
@@ -53,7 +67,7 @@ ClimaHub is a full-stack MERN platform designed for researchers to upload, explo
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```text
 climahub/
@@ -108,7 +122,7 @@ climahub/
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -129,7 +143,7 @@ climahub/
 
 ---
 
-## ⚙️ Environment Setup
+## Environment Setup
 
 The server uses an **embedded local MongoDB** — no Atlas or local MongoDB installation required. On first start it downloads the MongoDB binary and stores persistent data in `server/data/`.
 
@@ -145,7 +159,7 @@ JWT_SECRET=your_strong_jwt_secret_here
 
 ---
 
-## 🚀 Running the Project
+## Running the Project
 
 ### Prerequisites
 - Node.js ≥ 18
@@ -228,7 +242,7 @@ Register an account, upload `server/sample-climate-data.csv` as a test dataset, 
 
 ---
 
-## 📡 REST API Reference
+## REST API Reference
 
 ### Authentication — `/api/auth`
 
@@ -251,7 +265,7 @@ Register an account, upload `server/sample-climate-data.csv` as a test dataset, 
 
 ---
 
-## 📊 Sample Dataset
+## Sample Dataset
 
 A sample climate CSV is included at `server/sample-climate-data.csv`:
 
@@ -266,7 +280,7 @@ Upload it from the Upload page to immediately see charts and statistics generate
 
 ---
 
-## 🔒 Security Notes
+## Security Notes
 
 - **Passwords** are hashed with `bcryptjs` (salt rounds: 10) before storage.
 - **JWTs** are signed with `JWT_SECRET` and expire after 30 days.
@@ -275,6 +289,6 @@ Upload it from the Upload page to immediately see charts and statistics generate
 
 ---
 
-## 📜 License
+## License
 
 ISC — open for academic and research use.
