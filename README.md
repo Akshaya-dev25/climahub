@@ -6,6 +6,23 @@ ClimaHub is a full-stack MERN application that lets researchers upload, visualiz
 
 [![GitHub repo](https://img.shields.io/badge/GitHub-Akshaya--dev25%2Fclimahub-2ea44f?logo=github)](https://github.com/Akshaya-dev25/climahub)
 
+## 📸 Application Screenshots
+
+### Dashboard
+![ClimaHub Dashboard](dashboard.jpg)
+
+### Dataset Upload
+![Dataset Upload](dataset_upload.jpg)
+
+### Dataset Details
+![Dataset Details](dataset_details.jpg)
+
+### Dataset Visualization
+![Dataset Visualization](dataset_visualization.jpg)
+
+### User Authentication
+![Login Page](login.jpg)
+
 ---
 
 ## ✨ Features
