@@ -2,7 +2,7 @@
 
 > **Centralized Climate Research Data Platform for Universities and Environmental Science Labs**
 
-ClimaHub is a full-stack MERN application that lets researchers upload, visualize, and collaboratively discuss open climate and environmental datasets. It features a modern, climate-science-themed UI, a local embedded MongoDB (no external database required to run), JWT-protected endpoints, interactive Recharts visualizations, and a real-time comment system.
+ClimaHub is a full-stack MERN platform designed for researchers to upload, explore, visualize, and discuss climate and environmental datasets. It includes JWT-based authentication, interactive data visualizations using Recharts, and a dataset commenting feature. For local development, it uses MongoDB Memory Server, so a separately hosted database is not required.
 
 [![GitHub repo](https://img.shields.io/badge/GitHub-Akshaya--dev25%2Fclimahub-2ea44f?logo=github)](https://github.com/Akshaya-dev25/climahub)
 
