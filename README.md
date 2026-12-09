@@ -4,6 +4,12 @@
 
 ClimaHub is a full-stack MERN platform designed for researchers to upload, explore, visualize, and discuss climate and environmental datasets. It includes JWT-based authentication, interactive data visualizations using Recharts, and a dataset commenting feature. For local development, it uses MongoDB Memory Server, so a separately hosted database is not required.
 
+## Problem Statement
+
+Climate and environmental research datasets are often difficult to explore and analyze without specialized tools. Researchers need a convenient way to upload datasets, understand their contents, visualize trends, and share observations.
+
+ClimaHub brings these capabilities together in one platform, making climate data exploration and collaboration more accessible.
+
 ## Built With
 
 **Frontend:** React 19, Vite, React Router, JavaScript, CSS
